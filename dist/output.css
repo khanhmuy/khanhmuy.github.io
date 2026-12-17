@@ -4,8 +4,116 @@
 
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
 
+*, ::before, ::after{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop{
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
 /*
-! tailwindcss v3.4.3 | MIT License | https://tailwindcss.com
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
 */
 
 /*
@@ -448,116 +556,8 @@ video {
 
 /* Make elements with the HTML hidden attribute stay hidden by default */
 
-[hidden] {
+[hidden]:where(:not([hidden="until-found"])) {
   display: none;
-}
-
-*, ::before, ::after{
-  --tw-border-spacing-x: 0;
-  --tw-border-spacing-y: 0;
-  --tw-translate-x: 0;
-  --tw-translate-y: 0;
-  --tw-rotate: 0;
-  --tw-skew-x: 0;
-  --tw-skew-y: 0;
-  --tw-scale-x: 1;
-  --tw-scale-y: 1;
-  --tw-pan-x:  ;
-  --tw-pan-y:  ;
-  --tw-pinch-zoom:  ;
-  --tw-scroll-snap-strictness: proximity;
-  --tw-gradient-from-position:  ;
-  --tw-gradient-via-position:  ;
-  --tw-gradient-to-position:  ;
-  --tw-ordinal:  ;
-  --tw-slashed-zero:  ;
-  --tw-numeric-figure:  ;
-  --tw-numeric-spacing:  ;
-  --tw-numeric-fraction:  ;
-  --tw-ring-inset:  ;
-  --tw-ring-offset-width: 0px;
-  --tw-ring-offset-color: #fff;
-  --tw-ring-color: rgb(59 130 246 / 0.5);
-  --tw-ring-offset-shadow: 0 0 #0000;
-  --tw-ring-shadow: 0 0 #0000;
-  --tw-shadow: 0 0 #0000;
-  --tw-shadow-colored: 0 0 #0000;
-  --tw-blur:  ;
-  --tw-brightness:  ;
-  --tw-contrast:  ;
-  --tw-grayscale:  ;
-  --tw-hue-rotate:  ;
-  --tw-invert:  ;
-  --tw-saturate:  ;
-  --tw-sepia:  ;
-  --tw-drop-shadow:  ;
-  --tw-backdrop-blur:  ;
-  --tw-backdrop-brightness:  ;
-  --tw-backdrop-contrast:  ;
-  --tw-backdrop-grayscale:  ;
-  --tw-backdrop-hue-rotate:  ;
-  --tw-backdrop-invert:  ;
-  --tw-backdrop-opacity:  ;
-  --tw-backdrop-saturate:  ;
-  --tw-backdrop-sepia:  ;
-  --tw-contain-size:  ;
-  --tw-contain-layout:  ;
-  --tw-contain-paint:  ;
-  --tw-contain-style:  ;
-}
-
-::backdrop{
-  --tw-border-spacing-x: 0;
-  --tw-border-spacing-y: 0;
-  --tw-translate-x: 0;
-  --tw-translate-y: 0;
-  --tw-rotate: 0;
-  --tw-skew-x: 0;
-  --tw-skew-y: 0;
-  --tw-scale-x: 1;
-  --tw-scale-y: 1;
-  --tw-pan-x:  ;
-  --tw-pan-y:  ;
-  --tw-pinch-zoom:  ;
-  --tw-scroll-snap-strictness: proximity;
-  --tw-gradient-from-position:  ;
-  --tw-gradient-via-position:  ;
-  --tw-gradient-to-position:  ;
-  --tw-ordinal:  ;
-  --tw-slashed-zero:  ;
-  --tw-numeric-figure:  ;
-  --tw-numeric-spacing:  ;
-  --tw-numeric-fraction:  ;
-  --tw-ring-inset:  ;
-  --tw-ring-offset-width: 0px;
-  --tw-ring-offset-color: #fff;
-  --tw-ring-color: rgb(59 130 246 / 0.5);
-  --tw-ring-offset-shadow: 0 0 #0000;
-  --tw-ring-shadow: 0 0 #0000;
-  --tw-shadow: 0 0 #0000;
-  --tw-shadow-colored: 0 0 #0000;
-  --tw-blur:  ;
-  --tw-brightness:  ;
-  --tw-contrast:  ;
-  --tw-grayscale:  ;
-  --tw-hue-rotate:  ;
-  --tw-invert:  ;
-  --tw-saturate:  ;
-  --tw-sepia:  ;
-  --tw-drop-shadow:  ;
-  --tw-backdrop-blur:  ;
-  --tw-backdrop-brightness:  ;
-  --tw-backdrop-contrast:  ;
-  --tw-backdrop-grayscale:  ;
-  --tw-backdrop-hue-rotate:  ;
-  --tw-backdrop-invert:  ;
-  --tw-backdrop-opacity:  ;
-  --tw-backdrop-saturate:  ;
-  --tw-backdrop-sepia:  ;
-  --tw-contain-size:  ;
-  --tw-contain-layout:  ;
-  --tw-contain-paint:  ;
-  --tw-contain-style:  ;
 }
 
 .relative{
@@ -723,16 +723,16 @@ video {
   flex-direction: column;
 }
 
+.items-start{
+  align-items: flex-start;
+}
+
 .items-center{
   align-items: center;
 }
 
 .justify-start{
   justify-content: flex-start;
-}
-
-.justify-center{
-  justify-content: center;
 }
 
 .gap-1{
@@ -773,32 +773,32 @@ video {
 
 .border-green-light{
   --tw-border-opacity: 1;
-  border-color: rgb(64 160 43 / var(--tw-border-opacity));
+  border-color: rgb(64 160 43 / var(--tw-border-opacity, 1));
 }
 
 .border-pink-dark{
   --tw-border-opacity: 1;
-  border-color: rgb(245 194 231 / var(--tw-border-opacity));
+  border-color: rgb(245 194 231 / var(--tw-border-opacity, 1));
 }
 
 .border-red-light{
   --tw-border-opacity: 1;
-  border-color: rgb(210 15 57 / var(--tw-border-opacity));
+  border-color: rgb(210 15 57 / var(--tw-border-opacity, 1));
 }
 
 .border-surface0-dark{
   --tw-border-opacity: 1;
-  border-color: rgb(49 50 68 / var(--tw-border-opacity));
+  border-color: rgb(49 50 68 / var(--tw-border-opacity, 1));
 }
 
 .border-yellow-light{
   --tw-border-opacity: 1;
-  border-color: rgb(223 142 29 / var(--tw-border-opacity));
+  border-color: rgb(223 142 29 / var(--tw-border-opacity, 1));
 }
 
 .bg-base-light{
   --tw-bg-opacity: 1;
-  background-color: rgb(239 241 245 / var(--tw-bg-opacity));
+  background-color: rgb(239 241 245 / var(--tw-bg-opacity, 1));
 }
 
 .fill-current{
@@ -824,8 +824,8 @@ video {
   padding-bottom: 1.5rem;
 }
 
-.text-center{
-  text-align: center;
+.text-left{
+  text-align: left;
 }
 
 .align-middle{
@@ -876,7 +876,7 @@ video {
 
 .text-text-light{
   --tw-text-opacity: 1;
-  color: rgb(76 79 105 / var(--tw-text-opacity));
+  color: rgb(76 79 105 / var(--tw-text-opacity, 1));
 }
 
 .underline{
@@ -981,22 +981,22 @@ li {
 
 .selection\:bg-surface2-light *::-moz-selection{
   --tw-bg-opacity: 1;
-  background-color: rgb(172 176 190 / var(--tw-bg-opacity));
+  background-color: rgb(172 176 190 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:bg-surface2-light *::selection{
   --tw-bg-opacity: 1;
-  background-color: rgb(172 176 190 / var(--tw-bg-opacity));
+  background-color: rgb(172 176 190 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:bg-surface2-light::-moz-selection{
   --tw-bg-opacity: 1;
-  background-color: rgb(172 176 190 / var(--tw-bg-opacity));
+  background-color: rgb(172 176 190 / var(--tw-bg-opacity, 1));
 }
 
 .selection\:bg-surface2-light::selection{
   --tw-bg-opacity: 1;
-  background-color: rgb(172 176 190 / var(--tw-bg-opacity));
+  background-color: rgb(172 176 190 / var(--tw-bg-opacity, 1));
 }
 
 .hover\:scale-\[1\.03\]:hover{
@@ -1007,17 +1007,17 @@ li {
 
 .hover\:text-blue-light:hover{
   --tw-text-opacity: 1;
-  color: rgb(30 102 245 / var(--tw-text-opacity));
+  color: rgb(30 102 245 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-pink-light:hover{
   --tw-text-opacity: 1;
-  color: rgb(234 118 203 / var(--tw-text-opacity));
+  color: rgb(234 118 203 / var(--tw-text-opacity, 1));
 }
 
 .hover\:text-yellow-light:hover{
   --tw-text-opacity: 1;
-  color: rgb(223 142 29 / var(--tw-text-opacity));
+  color: rgb(223 142 29 / var(--tw-text-opacity, 1));
 }
 
 .focus\:outline-none:focus{
@@ -1042,8 +1042,8 @@ li {
     flex-direction: row;
   }
 
-  .sm\:items-start{
-    align-items: flex-start;
+  .sm\:justify-center{
+    justify-content: center;
   }
 
   .sm\:px-0{
@@ -1054,10 +1054,6 @@ li {
   .sm\:px-6{
     padding-left: 1.5rem;
     padding-right: 1.5rem;
-  }
-
-  .sm\:text-left{
-    text-align: left;
   }
 }
 
@@ -1071,66 +1067,66 @@ li {
 @media (prefers-color-scheme: dark){
   .dark\:border-green-dark{
     --tw-border-opacity: 1;
-    border-color: rgb(166 227 161 / var(--tw-border-opacity));
+    border-color: rgb(166 227 161 / var(--tw-border-opacity, 1));
   }
 
   .dark\:border-red-dark{
     --tw-border-opacity: 1;
-    border-color: rgb(243 139 168 / var(--tw-border-opacity));
+    border-color: rgb(243 139 168 / var(--tw-border-opacity, 1));
   }
 
   .dark\:border-surface0-light{
     --tw-border-opacity: 1;
-    border-color: rgb(204 208 250 / var(--tw-border-opacity));
+    border-color: rgb(204 208 250 / var(--tw-border-opacity, 1));
   }
 
   .dark\:border-yellow-dark{
     --tw-border-opacity: 1;
-    border-color: rgb(249 226 175 / var(--tw-border-opacity));
+    border-color: rgb(249 226 175 / var(--tw-border-opacity, 1));
   }
 
   .dark\:bg-base-dark{
     --tw-bg-opacity: 1;
-    background-color: rgb(30 30 46 / var(--tw-bg-opacity));
+    background-color: rgb(30 30 46 / var(--tw-bg-opacity, 1));
   }
 
   .dark\:text-text-dark{
     --tw-text-opacity: 1;
-    color: rgb(205 214 244 / var(--tw-text-opacity));
+    color: rgb(205 214 244 / var(--tw-text-opacity, 1));
   }
 
   .dark\:selection\:bg-surface2-dark *::-moz-selection{
     --tw-bg-opacity: 1;
-    background-color: rgb(88 91 112 / var(--tw-bg-opacity));
+    background-color: rgb(88 91 112 / var(--tw-bg-opacity, 1));
   }
 
   .dark\:selection\:bg-surface2-dark *::selection{
     --tw-bg-opacity: 1;
-    background-color: rgb(88 91 112 / var(--tw-bg-opacity));
+    background-color: rgb(88 91 112 / var(--tw-bg-opacity, 1));
   }
 
   .dark\:selection\:bg-surface2-dark::-moz-selection{
     --tw-bg-opacity: 1;
-    background-color: rgb(88 91 112 / var(--tw-bg-opacity));
+    background-color: rgb(88 91 112 / var(--tw-bg-opacity, 1));
   }
 
   .dark\:selection\:bg-surface2-dark::selection{
     --tw-bg-opacity: 1;
-    background-color: rgb(88 91 112 / var(--tw-bg-opacity));
+    background-color: rgb(88 91 112 / var(--tw-bg-opacity, 1));
   }
 
   .dark\:hover\:text-blue-dark:hover{
     --tw-text-opacity: 1;
-    color: rgb(137 180 250 / var(--tw-text-opacity));
+    color: rgb(137 180 250 / var(--tw-text-opacity, 1));
   }
 
   .dark\:hover\:text-pink-dark:hover{
     --tw-text-opacity: 1;
-    color: rgb(245 194 231 / var(--tw-text-opacity));
+    color: rgb(245 194 231 / var(--tw-text-opacity, 1));
   }
 
   .dark\:hover\:text-yellow-dark:hover{
     --tw-text-opacity: 1;
-    color: rgb(249 226 175 / var(--tw-text-opacity));
+    color: rgb(249 226 175 / var(--tw-text-opacity, 1));
   }
 }
